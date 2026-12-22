@@ -213,6 +213,7 @@ A curated collection of computer graphics resources covering fundamentals, advan
 #### Atmospheric & Volume Rendering
 - [Precomputed Atmospheric Scattering: a New Implementation](https://ebruneton.github.io/precomputed_atmospheric_scattering/)
 - [Production Volume Rendering](https://graphics.pixar.com/library/ProductionVolumeRendering/paper.pdf)
+- [WebGPU storm clouds (WGSL demo, flashing lightning)](https://anriku-ventures.github.io/webgpu-storm-clouds/)
 
 ### Denoising
 - [Autoencoders and the Denoising Feature: From Theory to Practice](https://towardsdatascience.com/autoencoders-and-the-denoising-feature-from-theory-to-practice-db7f7ad8fc78)
